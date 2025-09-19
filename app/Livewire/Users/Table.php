@@ -11,7 +11,7 @@ class Table extends Component
 
     public function mount()
     {
-        // Get latest 20 users
+
           $this->users = User::orderBy('id', 'asc')->get();
 
     }
